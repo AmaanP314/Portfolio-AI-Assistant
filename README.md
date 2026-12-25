@@ -254,7 +254,7 @@ To set up and run this project locally, follow these steps:
 
 ## Usage
 
-To chat with this chatbot, visit my [portfolio](https://amaanpoonawala.netlify.app/)
+This chatbot ran on an earlier version of my portfolio. To try it, run it locally with the steps above.
 
 The chatbot provides a `/chat` endpoint for interaction.
 
@@ -285,6 +285,6 @@ print(response.json())
 ```
 
 ## Contact
-Amaan Poonawala - [Portfolio](https://amaanp.netlify.app/) | [LinkedIn](https://www.linkedin.com/in/amaan-poonawala)
+Amaan Poonawala - [Portfolio](https://amaanp.com) | [LinkedIn](https://www.linkedin.com/in/amaan-poonawala)
 
 Feel free to reach out for any questions or feedback.
